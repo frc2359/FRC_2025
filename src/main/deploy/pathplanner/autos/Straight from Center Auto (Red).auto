@@ -1,0 +1,61 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Drive Straight to Reef (Red)"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Get Algae from Reef"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 4.0
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Low Center Algae to Processor (Red)"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Deposit Algae at Processor"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 4.0
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Processor to Near Low Algae (Red)"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Get Algae from Reef"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}
